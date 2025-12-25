@@ -1,0 +1,40 @@
+name: catatan_app
+description: "A simple Flutter project for Catatan Harian with CRUD, Provider, SQLite, Dark/Light theme, and REST API."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  provider: ^6.0.5
+
+  # Database
+  sqflite: ^2.2.8+4
+  path: ^1.8.3
+
+  # Local storage
+  shared_preferences: ^2.2.0
+
+  # Formatting date & time
+  intl: ^0.18.1
+
+  # iOS style icons
+  cupertino_icons: ^1.0.8
+
+  # HTTP client untuk REST API
+  http: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
